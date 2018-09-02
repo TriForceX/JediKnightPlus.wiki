@@ -4,10 +4,10 @@
   * [[Server Cvars|server-cvars]]
   * [[Rcon Commands|rcon-commands]]
   * [[Admin Commands|admin-commands]]
-* [[Client Side]]
-  * [[Client Cvars|client-cvars]]
   * [[Client Commands|client-commands]]
   * [[Saying Commands|client-commands]]
+* [[Client Side]]
+  * [[Client Cvars|client-cvars]]
 
 **Utilities**
 * [[Server Launcher|server-utilities]]
