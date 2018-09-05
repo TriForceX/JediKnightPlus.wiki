@@ -7,7 +7,10 @@
   * [[Client Commands|client-commands]]
   * [[Saying Commands|client-commands]]
 * [[Client Side]]
+  * [[Client Commands|ui-cvars]]
   * [[Client Cvars|client-cvars]]
+  * [[UI Cvars|ui-cvars]]
+  * [[UI Commands|ui-commands]]
 
 **Utilities**
 * [[Server Launcher|server-utilities]]
