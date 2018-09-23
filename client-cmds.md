@@ -11,31 +11,30 @@ Emotes are visual animations that allows you to sit down, greet someone, etc... 
 		<td>Cocky</td>
 		<td>ComeOn</td>
 		<td>ComTalk</td>
-	</tr><tr>
 		<td>CrossArms</td>
+	</tr><tr>
 		<td>DontKillMe</td>
 		<td>DontKnow</td>
 		<td>DontKnow2</td>
 		<td>Explain</td>
-	</tr><tr>
 		<td>Explain2</td>
 		<td>FakeDead</td>
+	</tr><tr>
 		<td>Flip</td>
 		<td>HandHips</td>
 		<td>Hug</td>
-	</tr><tr>
 		<td>Kiss</td>
 		<td>Kneel</td>
 		<td>Laugh</td>
+	</tr><tr>
 		<td>LookAround</td>
 		<td>LookAround2</td>
-	</tr><tr>
 		<td>Nod</td>
 		<td>Point</td>
 		<td>Point2</td>
 		<td>Punch</td>
-		<td>Punch2</td>
 	</tr><tr>
+		<td>Punch2</td>
 		<td>Sit</td>
 		<td>Sit2</td>
 		<td>Sit3</td>
@@ -47,30 +46,28 @@ Emotes are visual animations that allows you to sit down, greet someone, etc... 
 		<td>Spin</td>
 		<td>Spinr</td>
 		<td>Spin2</td>
-	</tr><tr>
 		<td>Spin2r</td>
+	</tr><tr>
 		<td>Taunt2</td>
 		<td>Taunt3</td>
 		<td>Think</td>
 		<td>Threaten</td>
-	</tr><tr>
 		<td>ThumbsUp</td>
 		<td>ThumbsDown</td>
+	</tr><tr>
 		<td>TossBack</td>
 		<td>TossOver</td>
 		<td>TossUp</td>
-	</tr><tr>
 		<td>Type</td>
 		<td>Type2</td>
 		<td>Victory</td>
+	</tr><tr>
 		<td>Waitning</td>
 		<td>WatchOut</td>
-	</tr><tr>
 		<td>Wave</td>
 		<td>Wave2</td>
 		<td>Write</td>
 		<td>Write2</td>
-		<td>&nbsp;</td>
 	</tr><tr>
 </tbody>
 </table>
