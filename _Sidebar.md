@@ -1,8 +1,8 @@
 **Jedi Knight Plus**
 * [[Home|home]]
 * [[Server Side|server-side]]
-  * [[Client Commands|client-commands]]
-  * [[Saying Commands|saying-commands]]
+  * [[Client Commands|Client-Commands]]
+  * [[Saying Commands|Saying-Commands]]
   * [[Server Cvars|server-cvars]]
   * [[Rcon Commands|rcon-cmds]]
   * [[Admin Commands|admin-cmds]]
@@ -12,4 +12,4 @@
 
 **Utilities**
 * [[Server Launcher|server-launcher]]
-* [[Config Generator|config-generator]]
+* [[Config Generator|http://google.cl]]
