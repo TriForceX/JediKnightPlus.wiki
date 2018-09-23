@@ -1,8 +1,8 @@
 **Jedi Knight Plus**
 * [[Home|home]]
 * [[Server Side|server-side]]
-  * [[Client Commands|client-cmds]]
-  * [[Saying Commands|saying-cmds]]
+  * [[Client Commands|client-commands]]
+  * [[Saying Commands|saying-commands]]
   * [[Server Cvars|server-cvars]]
   * [[Rcon Commands|rcon-cmds]]
   * [[Admin Commands|admin-cmds]]
