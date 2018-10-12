@@ -62,7 +62,7 @@ Emotes are visual animations that allows you to sit down, greet someone, etc... 
 		<td>Type2</td>
 		<td>Victory</td>
 	</tr><tr>
-		<td>Waitning</td>
+		<td>Waiting</td>
 		<td>WatchOut</td>
 		<td>Wave</td>
 		<td>Wave2</td>
