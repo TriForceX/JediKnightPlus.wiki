@@ -44,9 +44,9 @@ Emotes are visual animations that allows you to sit down, greet someone, etc... 
 		<td>Super2</td>
 		<td>Surrender</td>
 		<td>Spin</td>
-		<td>Spinr</td>
 		<td>Spin2</td>
-		<td>Spin2r</td>
+		<td>Spin3</td>
+		<td>Spin4</td>
 	</tr><tr>
 		<td>Taunt2</td>
 		<td>Taunt3</td>
