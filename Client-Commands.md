@@ -23,51 +23,51 @@ Emotes are visual animations that allows you to sit down, greet someone, etc... 
 		<td>Flip</td>
 		<td>HandHips</td>
 		<td>Hug</td>
+		<td>Hi</td>
 		<td>Kiss</td>
 		<td>Kneel</td>
-		<td>Laugh</td>
 	</tr><tr>
-		<td>LookAround</td>
-		<td>LookAround2</td>
+		<td>Laugh</td>
+		<td>Look</td>
+		<td>Look2</td>
 		<td>Nod</td>
 		<td>Point</td>
 		<td>Point2</td>
-		<td>Punch</td>
 	</tr><tr>
+		<td>Punch</td>
 		<td>Punch2</td>
 		<td>Sit</td>
 		<td>Sit2</td>
 		<td>Sit3</td>
 		<td>Shake</td>
-		<td>Super</td>
 	</tr><tr>
+		<td>Super</td>
 		<td>Super2</td>
 		<td>Surrender</td>
 		<td>Spin</td>
 		<td>Spin2</td>
 		<td>Spin3</td>
-		<td>Spin4</td>
 	</tr><tr>
+		<td>Spin4</td>
 		<td>Taunt2</td>
 		<td>Taunt3</td>
 		<td>Think</td>
 		<td>Threaten</td>
 		<td>ThumbsUp</td>
-		<td>ThumbsDown</td>
 	</tr><tr>
+		<td>ThumbsDown</td>
 		<td>TossBack</td>
 		<td>TossOver</td>
 		<td>TossUp</td>
 		<td>Type</td>
 		<td>Type2</td>
-		<td>Victory</td>
 	</tr><tr>
+		<td>Victory</td>
+		<td>Victory2</td>
 		<td>Waiting</td>
 		<td>WatchOut</td>
-		<td>Wave</td>
-		<td>Wave2</td>
-		<td>Write</td>
-		<td>Write2</td>
+		<td>Writing</td>
+		<td>Writing2</td>
 	</tr><tr>
 </tbody>
 </table>
