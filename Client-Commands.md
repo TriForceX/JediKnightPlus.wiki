@@ -22,8 +22,8 @@ Emotes are visual animations that allows you to sit down, greet someone, etc... 
 	</tr><tr>
 		<td>Flip</td>
 		<td>HandHips</td>
-		<td>Hug</td>
 		<td>Hi</td>
+		<td>Hug</td>
 		<td>Kiss</td>
 		<td>Kneel</td>
 	</tr><tr>
