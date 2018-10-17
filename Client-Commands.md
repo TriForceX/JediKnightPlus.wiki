@@ -8,34 +8,34 @@ Emotes are visual animations that allows you to sit down, greet someone, etc... 
 	<tr>
 		<td>Bar</td>
 		<td>Beg</td>
+		<td>Buried</td>
 		<td>Cocky</td>
 		<td>ComeOn</td>
 		<td>ComTalk</td>
-		<td>CrossArms</td>
 	</tr><tr>
+		<td>CrossArms</td>
 		<td>DontKillMe</td>
 		<td>DontKnow</td>
 		<td>DontKnow2</td>
 		<td>Explain</td>
 		<td>Explain2</td>
-		<td>FakeDead</td>
 	</tr><tr>
+		<td>FakeDead</td>
 		<td>Flip</td>
 		<td>HandHips</td>
 		<td>Hi</td>
 		<td>Hug</td>
 		<td>Kiss</td>
-		<td>Kneel</td>
 	</tr><tr>
+		<td>Kneel</td>
 		<td>Laugh</td>
 		<td>Look</td>
 		<td>Look2</td>
 		<td>Nod</td>
 		<td>Point</td>
-		<td>Point2</td>
 	</tr><tr>
+		<td>Point2</td>
 		<td>Punch</td>
-		<td>Punch2</td>
 		<td>Sit</td>
 		<td>Sit2</td>
 		<td>Sit3</td>
