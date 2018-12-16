@@ -1,5 +1,5 @@
 # Emotes
-Emotes are visual animations that allows you to sit down, greet someone, etc... There are over 50 emotes to choose from. _(Some might be disabled by the server)_. You can assign an emote to a key using the following command: `/bind <key> <emote>`
+Emotes are visual animations that allows you to sit down, greet someone, etc... There are over 50 emotes to choose from. _(Some might be disabled by the server)_. You can assign an emote to a key using the following command: `/bind <key> emote <emote>`
 
 **Emote list:**
 
