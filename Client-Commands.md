@@ -72,4 +72,4 @@ Emotes are visual animations that allows you to sit down, greet someone, etc... 
 </tbody>
 </table>
 
-**Note:** Some emotes are disabled on _JK2 1.02_ version due to the inexistence of these animations.
+**Note:** Some emotes are disabled on _JK2 1.02_ version due to the inexistence of some animations.
