@@ -17,7 +17,7 @@ The next list is all new server cvars added in this mod
 	</tr>
 	<tr>
 	<th>Description</th>
-	<td>Close the server (Set 0 to disable)</td>
+	<td>Closed server for maintenance or private use without password</td>
 	</tr>
 </table>
 </tbody>
