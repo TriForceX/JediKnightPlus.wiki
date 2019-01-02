@@ -51,8 +51,8 @@ The next list is all new server cvars added in this mod
 <table>
 <tr><th>Name</th><td>jk_emotesEnabled</td></tr>
 <tr><th>Values</th><td>"0", "-1"</td></tr>
-<tr><th>Example</th><td>"234881024"</td></tr>
-<tr><th>Description</th><td>Enable emotes</td></tr>
+<tr><th>Example</th><td>"234881024" (Only sit emotes)</td></tr>
+<tr><th>Description</th><td>Enable emotes by cvar calculation</td></tr>
 </table>
 
 <!-- -->
