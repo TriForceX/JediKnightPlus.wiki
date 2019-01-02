@@ -1,4 +1,4 @@
-# GamePlay
+# General
 New commands to execute from server console or rcon.
 
 <!-- -->
