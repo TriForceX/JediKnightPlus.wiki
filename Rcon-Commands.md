@@ -1,5 +1,5 @@
 # General
-Custom commands to execute from server console or using **rcon**.
+Custom commands to execute from server console or using **rcon** in game.
 
 <!-- -->
 
