@@ -14,7 +14,6 @@ New commands to execute from server console or rcon.
 
 <table>
 <tr><th>Name</th><td>pauseGame</td></tr>
-<tr><th>Values</th><td>None</td></tr>
 <tr><th>Example</th><td>/pauseGame</td></tr>
 <tr><th>Description</th><td>Toggles the value of jk_pauseGame cvar</td></tr>
 </table>
