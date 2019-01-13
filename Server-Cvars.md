@@ -31,6 +31,15 @@ The next list is all new server cvars added in this mod. For most cvars the valu
 <!-- -->
 
 <table>
+<tr><th>Name</th><td>jk_allowBlackNames</td></tr>
+<tr><th>Values</th><td>"0", "1"</td></tr>
+<tr><th>Example</th><td>"1"</td></tr>
+<tr><th>Description</th><td>Allow black color in name</td></tr>
+</table>
+
+<!-- -->
+
+<table>
 <tr><th>Name</th><td>jk_pauseGame</td></tr>
 <tr><th>Values</th><td>"0", "1"</td></tr>
 <tr><th>Example</th><td>"1"</td></tr>
@@ -40,10 +49,10 @@ The next list is all new server cvars added in this mod. For most cvars the valu
 <!-- -->
 
 <table>
-<tr><th>Name</th><td>jk_allowBlackNames</td></tr>
+<tr><th>Name</th><td>jk_pauseGameCenterPrint</td></tr>
 <tr><th>Values</th><td>"0", "1"</td></tr>
 <tr><th>Example</th><td>"1"</td></tr>
-<tr><th>Description</th><td>Allow black color in name</td></tr>
+<tr><th>Description</th><td>Shows a center print message when the game is paused</td></tr>
 </table>
 
 <!-- -->
