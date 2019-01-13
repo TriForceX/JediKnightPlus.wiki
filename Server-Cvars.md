@@ -85,7 +85,7 @@ The next list is all new server cvars added in this mod. For most cvars the valu
 <!-- -->
 
 <table>
-<tr><th>Name</th><td>jk_emotesPunchDMG</td></tr>
+<tr><th>Name</th><td>jk_emotesPunchDamage</td></tr>
 <tr><th>Values</th><td>"0", "1"</td></tr>
 <tr><th>Example</th><td>"15"</td></tr>
 <tr><th>Description</th><td>Enable damage (in HP) on "punch" and "punch2" emotes</td></tr>
