@@ -1,5 +1,5 @@
 # General
-New commands to execute from server console or rcon.
+Custom commands to execute from server console or rcon.
 
 <!-- -->
 
