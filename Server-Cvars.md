@@ -1,4 +1,4 @@
-# New Cvars
+# Custom Cvars
 The next list is all new server cvars added in this mod. For most cvars the value "0" are to  _disable_ and "1" to _enable_.
 
 <!-- -->
