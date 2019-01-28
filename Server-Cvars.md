@@ -40,6 +40,15 @@ The next list is all custom server cvars added in this mod. For most cvars the v
 <!-- -->
 
 <table>
+<tr><th>Name</th><td>jk_dropFlag</td></tr>
+<tr><th>Values</th><td>"0", "1"</td></tr>
+<tr><th>Example</th><td>"1"</td></tr>
+<tr><th>Description</th><td>Enables drop flag command in CTF & CTY game types</td></tr>
+</table>
+
+<!-- -->
+
+<table>
 <tr><th>Name</th><td>jk_pauseGame</td></tr>
 <tr><th>Values</th><td>"0", "1"</td></tr>
 <tr><th>Example</th><td>"1"</td></tr>
