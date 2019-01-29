@@ -79,7 +79,7 @@ The next list is all custom server cvars added in this mod. For most cvars the v
 <tr><th>Name</th><td>jk_emotesBreak</td></tr>
 <tr><th>Values</th><td>"0", "1"</td></tr>
 <tr><th>Example</th><td>"1"</td></tr>
-<tr><th>Description</th><td>Enable emote usage in air / on player</td></tr>
+<tr><th>Description</th><td>Enable emote usage in air or on player</td></tr>
 </table>
 
 <!-- -->
