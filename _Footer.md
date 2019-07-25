@@ -1,1 +1,1 @@
-This mod is for **Jedi Knight 2 Multiplayer** _(1.02, 1.03 and 1.04 versions)_. If i missed something or if you have a question/suggestion, please send me an e-mail to [triforce@jk2mp.com](triforce@jk2mp.com)
+This mod is for **Jedi Knight 2 Multiplayer** _(all game versions support)_. If i missed something or if you have a question/suggestion join my **Discord** chat server [here](https://discord.gg/tfJRtzV) or send me an e-mail to triforce@jgznetwork.com
