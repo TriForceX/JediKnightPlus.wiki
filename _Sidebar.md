@@ -1,5 +1,6 @@
 **Jedi Knight Plus**
 * [[Home]]
+* [[Setup]]
 * [[Server Side]]
   * [[Client Commands]]
   * [[Saying Commands]]
