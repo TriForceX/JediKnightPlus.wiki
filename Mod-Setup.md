@@ -1,5 +1,3 @@
-# Server Setup
-
 Before start is highly recommend to use [JK2MV](https://jk2mv.org/downloads) to play the game and host dedicated servers, specially because **JK2MV** has multi-version support, lots of game improvements and fixes. For mod setup follow the next steps:
 
 1. Download the lastest mod **release** [here](https://github.com/TriForceX/JediKnightPlus/releases)
