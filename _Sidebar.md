@@ -1,13 +1,13 @@
 **Jedi Knight Plus**
 * [[Home]]
 * [[Setup]]
-* [[Server Side]]
+* Server Side
   * [[Client Commands]]
   * [[Saying Commands]]
   * [[Server Cvars]]
   * [[Rcon Commands]]
   * [[Admin Commands]]
-* [[Client Side]]
+* Client Side
   * [[Client Cvars]]
   * [[UI Cvars]]
 
