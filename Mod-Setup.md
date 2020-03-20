@@ -1,0 +1,16 @@
+# Server Setup
+
+Before start is highly recommend to use [JK2MV](https://jk2mv.org/downloads) to play the game and host dedicated servers, specially because **JK2MV** has multi-version support, lots of game improvements and fixes. For mod setup follow the next steps:
+
+1. Download the lastest mod **release** [here](https://github.com/TriForceX/JediKnightPlus/releases)
+2. Go to `GameData` (the directory which holds `jk2mp.exe` or `jk2ded.exe`)
+3. Unpack the `JediKnightPlus` folder into `GameData` directory
+4. To configure mod options edit the files which starts with `jkplus_<name>.cfg` for example `jkplus_server.cfg`
+8. For *Windows* you can launch the server using the file `jkplus_launcher.exe` and follow the steps on it
+5. Or you can launch the server in-game using **server setup** or using the **console** in *Windows*, *Linux* or *OSX*
+6. For *Windows* use the following parameters: 
+   - `C:\<path to jk2>\GameData\jk2mvded.exe +set fs_game JediKnightPlus +exec jkplus_server.cfg`
+7. For *Linux* or *OSX* use the following parameters: 
+   - `./jk2mvded +set fs_game JediKnightPlus +exec jkplus_server.cfg`
+9. You can use any JK2 dedicated server binary on the previous steps: `jk2mp`, `jk2ded` or `jk2mvded`
+10. That's it! Your server is now ready to use **Jedi Knight Plus Mod**
