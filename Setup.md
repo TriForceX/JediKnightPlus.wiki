@@ -2,10 +2,11 @@ Before start is highly recommend to use [JK2MV](https://jk2mv.org/downloads) to 
 
 ### Get the mod
 1. Download the lastest mod **release** [here](https://github.com/TriForceX/JediKnightPlus/releases)
-   - You can **compile** the mod yourself just generating the project files and selecting `Build QVMs` solution on Windows Visual Studio, or using the `build-unix-qvms.sh` for Linux/OSX
 1. Go to `GameData` (the directory which holds `jk2mp.exe` or `jk2ded.exe` in the main game folder)
 1. Unpack the `JediKnightPlus` folder into `GameData` directory
 1. Now you are ready to play and host **Jedi Knight Plus Mod**
+
+**Developer note:** You can compile the mod yourself just generating the project files and selecting `Build QVMs` solution on Windows Visual Studio, or using the `build-unix-qvms.sh` for Linux/OSX
 
 ### Server setup
 1. To configure mod options edit the files which starts with `jkplus_<name>.cfg` for example `jkplus_server.cfg`
