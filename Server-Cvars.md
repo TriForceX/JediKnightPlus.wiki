@@ -49,6 +49,15 @@ The next list is all custom server cvars added in this mod. For most cvars the v
 <!-- -->
 
 <table>
+<tr><th>Name</th><td>jk_dropFlagTime</td></tr>
+<tr><th>Values</th><td>"0", "10"</td></tr>
+<tr><th>Example</th><td>"30"</td></tr>
+<tr><th>Description</th><td>Drop Flag command waiting time (in seconds) to use it again</td></tr>
+</table>
+
+<!-- -->
+
+<table>
 <tr><th>Name</th><td>jk_pauseGame</td></tr>
 <tr><th>Values</th><td>"0", "1"</td></tr>
 <tr><th>Example</th><td>"1"</td></tr>
