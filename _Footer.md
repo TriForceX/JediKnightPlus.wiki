@@ -1,1 +1,1 @@
-This mod is for **Jedi Knight 2 Multiplayer** _(all game versions support)_. If i missed something or if you have a question/suggestion join my **Discord** chat server [here](https://discord.gg/tfJRtzV) or send me an e-mail to triforce@gznetwork.com
+This mod is for **Jedi Knight II: Jedi Outcast Multiplayer**. If i missed something or if you have a question/suggestion join my **Discord** chat server [here](https://discord.gznetwork.com/jkplus) or send me an e-mail to triforce@gznetwork.com
