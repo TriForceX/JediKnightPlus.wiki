@@ -75,4 +75,4 @@ Emotes are visual animations that allows you to sit down, greet someone, etc... 
 **Note:** Some emotes are disabled on _JK2 1.02_ version due to the inexistence of some animations.
 
 # Callvote
-There are some upgrades to the original callvote options. For now you can additionaly choose the server gameplay using **/callvote gameplay <version>** _(Option availables are: 1.02, 1.03 and 1.04)_.
+There are some upgrades to the original callvote options. For now you can additionaly choose the server gameplay using `/callvote gameplay <version>` _(Option availables are: 1.02, 1.03 and 1.04)_.
