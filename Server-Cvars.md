@@ -68,8 +68,8 @@ The next list is all custom server cvars added in this mod. For most cvars the v
 
 <table>
 <tr><th>Name</th><td>jk_pauseGameCenterPrint</td></tr>
-<tr><th>Values</th><td>"0", "1"</td></tr>
-<tr><th>Example</th><td>"1"</td></tr>
+<tr><th>Values</th><td>"0", "Text"</td></tr>
+<tr><th>Example</th><td>"Pay attention, lets organize the teams!"</td></tr>
 <tr><th>Description</th><td>Shows a center print message when the game is paused</td></tr>
 </table>
 
