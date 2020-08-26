@@ -14,6 +14,7 @@ Before start is highly recommend to use [JK2MV](https://jk2mv.org/downloads) to 
 1. For *Linux* or *OSX* use the following parameters: 
    - `./jk2mvded +set fs_game JediKnightPlus +exec jkplus_server.cfg`
 1. You can use any JK2 dedicated server binary on the previous steps: `jk2mp`, `jk2ded` or `jk2mvded`
+1. Is highly recommended to use `ref_whitelist` and `ref_forcelist` to force the plugin usage _(See example `assets`)
 1. That's it! Your server is now ready to host a **Jedi Knight Plus Mod** server
 
 ### Developer notes
