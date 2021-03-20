@@ -10,6 +10,3 @@
 * Plugin
   * [[Client Options]]
   * [[UI Options]]
-
-**Others**
-* [[Config Generator]]
