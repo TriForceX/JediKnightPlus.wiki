@@ -11,6 +11,6 @@
   * [[Client Options]]
   * [[UI Options]]
 
-**Utilities**
-* [[Server Launcher]]
+**Others**
 * [[Config Generator]]
+* [[Public Requests]]
