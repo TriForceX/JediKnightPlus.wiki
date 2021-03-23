@@ -25,7 +25,7 @@ Custom commands to execute from server console or using `/rcon <command> <value>
 <tr><th>Name</th><td>reload</td></tr>
 <tr><th>Values</th><td>"random_begin", "server_news", "teleport_chats"</td></tr>
 <tr><th>Example</th><td>/reload "server_news"</td></tr>
-<tr><th>Description</th><td>Reload custom server config files</td></tr>
+<tr><th>Description</th><td>Reload custom pre-loaded server config files</td></tr>
 </table>
 
 <!-- -->
