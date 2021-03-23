@@ -41,7 +41,7 @@ Custom commands to execute from server console or using `/rcon <command> <value>
 
 <table>
 <tr><th>Name</th><td>changeMusic</td></tr>
-<tr><th>Values</th><td>"file"</td></tr>
+<tr><th>Values</th><td>"file_name"</td></tr>
 <tr><th>Example</th><td>/changeMusic "music/endcredits.mp3"</td></tr>
 <tr><th>Description</th><td>Change the current map background music</td></tr>
 </table>
