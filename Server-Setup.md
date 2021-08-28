@@ -10,9 +10,10 @@ Before start is highly recommend to use [JK2MV](https://jk2mv.org/downloads) to 
 1. To configure mod options edit the files which starts with `jkplus_<name>.cfg` for example `jkplus_server.cfg`
 1. You can launch the server in-game using **server setup** menu, but is recommended to use the dedicated server binaries _(jk2mvded or jk2ded)_
 1. For *Windows* use the following parameters: 
-   - `C:\<path to jk2>\GameData\jk2mvded.exe +set fs_game JediKnightPlus +exec jkplus_server.cfg`
+   - `C:\<path to JK2>\GameData\jk2mvded.exe +set dedicated 2 +set net_port 28070 +set fs_game JediKnightPlus +exec jkmod_server.cfg`
 1. For *Linux* or *OSX* use the following parameters: 
-   - `./jk2mvded +set fs_game JediKnightPlus +exec jkplus_server.cfg`
+   - `cd /<path to JK2>/GameData/`
+   - `./jk2mvded +set dedicated 2 +set net_port 28070 +set fs_game JediKnightPlus +exec jkmod_server.cfg`
 1. You can use any JK2 dedicated server binary on the previous steps: `jk2mp`, `jk2ded` or `jk2mvded`
 1. Is highly recommended to use `ref_whitelist` and `ref_forcelist` to force the plugin usage _(See example `assets`)_
 1. That's it! Your server is now ready to host a **Jedi Knight Plus Mod** server
