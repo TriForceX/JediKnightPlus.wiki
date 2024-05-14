@@ -7,6 +7,7 @@
   * [[Server Options]]
   * [[Rcon Commands]]
   * [[Admin Commands]]
+  * [Cvar Calculator](https://jkplus.github.io/calculator.html)
 * Plugin
   * [[Client Options]]
   * [[UI Options]]
